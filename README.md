@@ -76,7 +76,7 @@ review automated: `audit --dir <folder> [--mode auto|skill|mcp] [--json] [--min-
 [--out report.md]`, read-only, offline, never executing the folder it audits. It is available
 on Agensi from the same creator.
 
-Paid edition on Agensi: [MCP & Skill Security Audit](https://www.agensi.io/skills/mcp-skill-security-audit-check-before-you-publish).
+Paid edition on Agensi: [MCP & Skill Security Audit](https://www.agensi.io/skills/mcp-skill-security-audit-before-you-publish).
 
 ## Honest limits
 
